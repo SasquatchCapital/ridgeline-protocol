@@ -1,0 +1,27 @@
+{
+  "chainId": 8453,
+  "network": "base-mainnet",
+  "deployedAt": "2026-12-09T22:52:55.738Z",
+  "external": {
+    "usdc": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "timberlineProvenance": "0x63b7Cf817aeC8100A2E2F07bC7910e07e8ED8956"
+  },
+  "contracts": {
+    "RidgelineProgressSeal": {
+      "address": "0x875d4c31a4773dfb4201520f92a59854cb67d39c",
+      "txHash": "0xf4c0a88fb6e2a3b1aca94d825145acc55af4e08bb473a965522dd910d3e1eb1a"
+    },
+    "OpsVault": {
+      "address": "0x9dd0288004878beb7af051f7d73c3fd88d6e9f2e",
+      "txHash": "0x46ed63d543cb98c6ddb020147a514662db4fd496dc44068d9c081e7d4df13a1c"
+    },
+    "OpsVaultFactory": {
+      "address": "0x6b25a1038516b15424bb8c5dc6f6230647fd3079",
+      "txHash": "0xe21a54c8f158562a9b8e5b60e779e334abd39b7e139cc03f89480c3d630e0bfc"
+    },
+    "RidgelineViewerPass": {
+      "address": "0x50e8f0e0476af8f6eff5a7005b8bcd77c309c709",
+      "txHash": "0xfd0ccc4f12c6a3de4743077d37a53e83f11ee97a9eb83a95b8f6b54e94ad6dec"
+    }
+  }
+}
